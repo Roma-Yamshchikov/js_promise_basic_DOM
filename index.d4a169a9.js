@@ -1,0 +1,2 @@
+var e=document.querySelector(".logo");new Promise(function(t){e.addEventListener("click",function(){t()})}).then(function(){var e=document.createElement("div");e.classList.add("message"),e.textContent="Promise was resolved!",document.body.append(e)}).catch(),new Promise(function(e,t){setTimeout(function(){t(Error("Promise was rejected!"))},3e3)}).then().catch(function(){var e=document.createElement("div");e.classList.add("message","error-message"),e.textContent="Promise was rejected!",document.body.append(e)});
+//# sourceMappingURL=index.d4a169a9.js.map
